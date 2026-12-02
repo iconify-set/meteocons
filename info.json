@@ -1,0 +1,27 @@
+{
+    "prefix": "meteocons",
+    "name": "Meteocons",
+    "total": 447,
+    "version": "3.0.0",
+    "author": {
+        "name": "Bas Milius",
+        "url": "https://github.com/basmilius/weather-icons"
+    },
+    "license": {
+        "title": "MIT",
+        "spdx": "MIT",
+        "url": "https://github.com/basmilius/weather-icons/blob/dev/LICENSE"
+    },
+    "samples": [
+        "sunrise-fill",
+        "windsock"
+    ],
+    "height": 32,
+    "displayHeight": 16,
+    "category": "High Detail Multicolor",
+    "tags": [
+        "Uses Stroke",
+        "Contains Animations"
+    ],
+    "palette": true
+}
